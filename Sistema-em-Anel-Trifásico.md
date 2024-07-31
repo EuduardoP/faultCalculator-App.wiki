@@ -1,7 +1,7 @@
 
 Você será recebido com a seguinte página
 
-![Página do sistema em anel monofásico](https://i.imgur.com/1KTBi57.png)
+![Página do sistema em anel trifásico](https://i.imgur.com/1KTBi57.png)
 
 **É importante notar que você só conseguirá inserir valores quando escolhido como será inserido esses dados, na aba central superior.**
 
