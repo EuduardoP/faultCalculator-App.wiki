@@ -16,5 +16,5 @@ Ao selecionar você poderá escolher o tipo de sistema que será analisado, pode
 
 ><a href="https://github.com/EuduardoP/faultCalculator-App/wiki/Sistema-em-Radial-Monof%C3%A1sico">Sistema Radial com curto Monofásico </a>
 
->Sistema Radial com curto Trifásico
+><a href="https://github.com/EuduardoP/faultCalculator-App/wiki/Sistema-em-Radial-Trif%C3%A1sico">Sistema Radial com curto Trifásico </a>
 
