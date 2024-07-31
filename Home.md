@@ -1,3 +1,20 @@
 ## Bem vindo a Wiki do Fault Calculator App 👋
 Aqui você ira encontrar como configurar cada página, para encontrar os resultados necessários
+
 ![Página inicial do apĺicativo](https://imgur.com/EF3V9Mi.png)
+
+## Primeiro acesso ao aplicativo
+
+Ao a abrir o aplicativo, você será recebido pelo modal da definição de bases, basta definir a base do sistema que será calculado e apertar Enter, ou clicar em Aplicar
+
+![Página inicial do apĺicativo](https://imgur.com/n5j2RTH.png)
+
+Ao selecionar você poderá escolher o tipo de sistema que será analisado, podendo escolher entre
+>Sistema em Anel com curto Monofásico
+
+>Sistema em Anel com curto Trifásico
+
+>Sistema Radial com curto Monofásico
+
+>Sistema Radial com curto Trifásico
+
