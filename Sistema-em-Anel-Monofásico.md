@@ -1,4 +1,3 @@
-## Sistema em Anel com curto Monofásico
 
 Você será recebido com a seguinte página
 
