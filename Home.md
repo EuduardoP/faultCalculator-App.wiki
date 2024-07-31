@@ -12,7 +12,7 @@ Ao a abrir o aplicativo, você será recebido pelo modal da definição de bases
 Ao selecionar você poderá escolher o tipo de sistema que será analisado, podendo escolher entre
 ><a href="https://github.com/EuduardoP/faultCalculator-App/wiki/Sistema-em-Anel-Monof%C3%A1sico">Sistema em Anel com curto Monofásico</a>
 
->Sistema em Anel com curto Trifásico
+><a href="https://github.com/EuduardoP/faultCalculator-App/wiki/Sistema-em-Anel-Trif%C3%A1sico">Sistema em Anel com curto Trifásico </a>
 
 >Sistema Radial com curto Monofásico
 
