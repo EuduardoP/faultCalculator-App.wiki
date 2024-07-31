@@ -1,0 +1,17 @@
+## Sistema em Anel com curto Monofásico
+
+Você será recebido com a seguinte página
+
+![Página do sistema em anel monofásico](https://i.imgur.com/aqv8R0o.png)
+
+**É importante notar que você só conseguirá inserir valores quando escolhido como será inserido esses dados, na aba central superior.**
+
+Após isso, será liberado a inserção de valores, na imagem foram inseridos valores exemplos, o aplicativo irá emitir um alerta se algum valor for inserido de maneira errada, e sugerirá a maneira correta de inserir o valor, como pode ser visto na imagem a seguir:
+
+![Imagem com erro na entrada, mostrando erro](https://i.imgur.com/gzRUS21.png)
+
+O botão para calcular será ativado quando todos os campos forem preenchidos, e ao clicar, a aba de resultados irá aparecer
+
+![Imagem dos resultados](https://imgur.com/k6mGTv3.png)
+
+Nela é possível visualizar as correntes de curto em pu e em kA e exportar os resultados em formato .csv
