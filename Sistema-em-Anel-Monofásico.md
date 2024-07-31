@@ -15,4 +15,4 @@ O botão para calcular será ativado quando todos os campos forem preenchidos, e
 
 Nela é possível visualizar as correntes de curto em pu e em kA e exportar os resultados em formato .csv
 
-**Ao abrir o arquivo .csv no seu aplicativo de planilhas favorito, lembre-se de usar vírgula como opção de separador***
+**Ao abrir o arquivo .csv no seu aplicativo de planilhas favorito, lembre-se de usar vírgula como opção de separador**
