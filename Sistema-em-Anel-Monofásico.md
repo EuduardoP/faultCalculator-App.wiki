@@ -11,6 +11,6 @@ Após isso, será liberado a inserção de valores, na imagem foram inseridos va
 
 O botão para calcular será ativado quando todos os campos forem preenchidos, e ao clicar, a aba de resultados irá aparecer
 
-![Imagem dos resultados](https://imgur.com/k6mGTv3.png)
+![Imagem dos resultados](https://imgur.com/GJxIZEX.png)
 
 Nela é possível visualizar as correntes de curto em pu e em kA e exportar os resultados em formato .csv
